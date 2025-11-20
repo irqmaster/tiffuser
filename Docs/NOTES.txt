@@ -1,0 +1,11 @@
+KEY TERMS:
+    - B02:  Sentinel-2 Band 2 (Blue, 490 nm)
+    - B03:  Sentinel-2 Band 3 (Green, 560 nm)
+    - B04:  Sentinel-2 Band 4 (Red, 665 nm)
+    - B08:  Sentinel-2 Band 8 (NIR, 842 nm)
+    - TCI:  True Color Image (B04/B03/B02 composite)
+    - AOT:  Aerosol Optical Thickness
+    - L1C:  Top of Atmosphere (TOA) reflectance
+    - L2A:  Bottom of Atmosphere (BOA) reflectance (after correction)
+    - R10m: Resolution group of 10 m bands (B02, B03, B04, B08)
+    - R20m: Resolution group of 20 m bands (additional spectral bands)
